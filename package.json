@@ -9,8 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@boreal-ui/cli": "^0.1.1",
-    "@boreal-ui/next": "^0.1.1",
+    "@boreal-ui/cli": "^0.1.2",
+    "@boreal-ui/next": "^0.1.2",
     "@boreal-ui/types": "^0.1.0",
     "next": "16.2.7",
     "react": "19.2.4",
